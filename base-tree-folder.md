@@ -1,0 +1,41 @@
+```
+└── 📁fe-kasma-dashboard
+    └── 📁.agents
+        └── 📁skills
+            └── 📁remix
+                └── 📁references
+                    ├── animate-elements.md
+                    ├── assets-and-browser-modules.md
+                    ├── auth-and-sessions.md
+                    ├── component-model.md
+                    ├── create-mixins.md
+                    ├── data-and-validation.md
+                    ├── hydration-frames-navigation.md
+                    ├── middleware-and-server.md
+                    ├── mixins-styling-events.md
+                    ├── routing-and-controllers.md
+                    ├── testing-patterns.md
+                ├── SKILL.md
+    └── 📁app
+        └── 📁assets
+            ├── entry.ts
+        └── 📁controllers
+            ├── auth.tsx
+            ├── home.tsx
+        └── 📁ui
+            ├── document.tsx
+            ├── layout.tsx
+            ├── prompt-button.tsx
+            ├── scaffold-home-page.tsx
+        └── 📁utils
+            ├── render.tsx
+        ├── assets.ts
+        ├── router.ts
+        ├── routes.ts
+    ├── AGENTS.md
+    ├── package.json
+    ├── README.md
+    ├── server.ts
+    ├── tsconfig.json
+    └── yarn.lock
+```
